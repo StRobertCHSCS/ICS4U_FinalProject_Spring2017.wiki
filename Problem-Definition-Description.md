@@ -7,8 +7,10 @@ Your problem statement should answer 4 questions:
 
 **What is the problem?** In design terms, this also translates to: what is the need?
 Who does the problem affect and how? This is important because the people who are affected by the problem will be the users of your app.
+
 **Why is it important to solve?** Why is this problem compelling and do you have any evidence of the problem to back up your argument? What insight do you have to offer in solving the problem?
-What is the solution? This does not need to be a long response right now, just enough to give a little understanding of how the problem will be addressed.
+
+**What is the solution?** This does not need to be a long response right now, just enough to give a little understanding of how the problem will be addressed.
 
 For your purposes right now, the problem statement should not be longer than a paragraph. You can definitely explore your ideas and write them down, but as a team you should narrow down your problem statement together.  
 
